@@ -9,16 +9,19 @@ Prognozowane zmiany:
 WIG20
 
 wypada: ORANGEPL
+
 wchodzi: TAURONPE
 
 mWIG40
 
 wypadają: TAURONPE, HUUUGE
+
 wchodzą: ORANGEPL, POLIMEXMS
 
 sWIG80:
 
 wypadają: POLIMEXMS, XTPL, MERCOR; blisko granicy są PEKABEX/MLSYSTEM/MABION
+
 wchodzą: HUUUGE, MEDINICE, ANSWEAR/COALENERG(?), + ew. ZREMB/IMCOMPANY/ATREM na miejsca ww. [DIGITANET wszedł w ramach korekty nadzwyczajnej 20.02]
 
-Po co komukolwiek takie dane - pozostawiam jako ćwiczenia dla czytelnika;)
+Po co komukolwiek takie dane - pozostawiam jako ćwiczenie dla czytelnika;)
