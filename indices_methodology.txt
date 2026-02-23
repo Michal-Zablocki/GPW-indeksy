@@ -1,0 +1,36 @@
+wyznaczenie z 18 lutego lutego na zmianę 20 marca
+
+1) kryteria bazowe
+2) nie ostatni kwartyl względem kapitalizacji
+
+R(i) = 0,4 * sT(i) + 0,6 * sC(i)
+R(i) - punkty rankingowe spółki „i”
+sT(i) - udział spółki „i” w łącznych obrotach akcjami spółek uczestniczących w rankingu za ostatnie 12 miesięcy
+sC(i) - udział spółki „i” w wartości akcji w wolnym obrocie spółek uczestniczących w rankingu w dniu jego sporządzenia.
+
+MWO(%) = mediana(DWO(%))
+DWO% = (dzienny wolumen obrotu / liczba akcji w wolnym obrocie*) * 100%
+*wg stanu na koniec miesiąca
+
+1)
+4.1.1 Selekcja wstępna
+W pierwszym etapie dokonuje się selekcji spółek, które mogą uczestniczyć w rankingu indeksów.
+Uczestnikami rankingu zostają spółki, które spełnią kryteria bazowe oraz nie znalazły się w ostatnim kwartylu zestawienia wg kapitalizacji w wolnym obrocie.
+
+2)
+4.1.2 Ranking indeksu
+Dla indeksów WIG20, WIG20TR, mWIG40,mWIG40TR, sWIG80, sWIG80TR,WIG30i  WIG30TR, i tworzony jest jeden wspólny ranking.
+Wyselekcjonowane spółki są pozycjonowane w rankingu w zależności od liczby punktów rankingowych.
+Punkty rankingowe oblicza się wg wzoru:R(i) = 0,4* sT(i) + 0,6* sC(i)
+
+3)
+4.1.2.1 Miesięczny Wskaźnik Obrotu (MWO)
+Kwalifikacja spółki do danego indeksu w ramach rewizji rocznej lub korekty kwartalnej odbywa się dodatkowo w oparciu o Miesięczny Wskaźnik Obrotu (MWO),
+wyznaczany niezależnie dla Indeksów WIG20, mWIG40, sWIG80 i WIG30
+Poziomy wskaźnika dla każdej Spółki weryfikowane za okres **ostatnich 12 pełnych miesięcy kalendarzowych przed dniem rankingu** za wyjątkiem miesiąca,
+w którym spółka debiutowała, dla którego wskaźnik MWO jest wyznaczany na podstawie danych z sesji, na których spółka była notowana.
+Każda spółka, aby zakwalifikować się do listy uczestników Indeksu, przechodzi następujący proces weryfikacji:
+• pierwszy etap - kwalifikacja do indeksu następuje, gdy spółka przekroczy poziom wskaźnika MWO w 8 spośród 12 miesięcy; spełnienie tego kryterium kończy weryfikację.
+• drugi etap - jeżeli spółka nie zakwalifikuje się do indeksu w pierwszym etapie, przeprowadzana jest weryfikacja w drugim etapie,
+w ramach której spółka kwalifikuje się do indeksu, gdy przekroczy poziom wskaźnika MWO w 4 spośród ostatnich 6 miesięcy. Spełnienie tego kryterium kończy weryfikację.
+Jeśli spółka nie spełnia kryterium MWO w pierwszym lub drugim etapie, nie może być zakwalifikowana do danego indeksu.

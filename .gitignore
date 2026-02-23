@@ -1,0 +1,6 @@
+.env
+*tmp*
+/data/input/stooq/*
+/data/output/*
+/data/results/stooq/*
+*.pdf

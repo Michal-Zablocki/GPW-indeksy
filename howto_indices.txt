@@ -1,0 +1,23 @@
+Przewidywanie zmian mających miejsce w najbliższej korekcie - instrukcja
+
+plik indices.py
+
+1. THRESHOLD - zapisać świeże dane o MWO(%) pobrane ze strony gpwbenchmark.pl
+2. get_dates_of_interest - ustawić daty, np. dla korekty marcowej w 2026, daty to 2025-02 - 2026-01
+3. get_shares_dict - wrzucić świeży plik
+4. get_data_on_wig - wrzucić świeży plik
+5. get_ranking_candidates - wrzucić świeży plik
+6. aggregate_stooq_data_to_month - wrzucić świeże pliki
+7. DICT_DATE, FF_DATE - ustawić odpowiednie
+8. uwzględnić korekty w liczbie akcji, które miały miejsce, a nie zostały uwzględnione w plikach wyżej oraz limity w udziale jednej spółki w indeksie
+9. clean_transform_wig_components - ręcznie ściągnąć obecną zawartość indeksów
+10. wynik końcowy: data/results/ranking_{date}.csv
+
+# TODO [high] - zobaczyć, czemu nie jest dokładne
+# TODO [medium] - używać pliku z get_shares_dict do get_ranking_candidates
+# TODO [medium] - dodać przewidywaną wartość kupna, porównać z obrotami
+# TODO [medium] stworzyć osobne rankingi dla: wig20, mwig40, swig80, wig140, wig
+# TODO [low] - get data on actual price volume rather than (open + close) / 2 * volume
+# TODO [low] improve readability
+
+voila
