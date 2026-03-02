@@ -1,0 +1,84 @@
+4. Zmiany okresowe
+Zmiany w składzie portfeli wszystkich indeksów giełdowych dokonywane są po sesji w trzeci piątek marca, czerwca, września i
+grudnia. Wyjątek stanowi indeks CEEplus, którego skład rewidowany jest raz w roku po ostatniej sesji czerwca.
+4.1 WIG20, WIG20TR, mWIG40, sWIG80, WIG30, WIG30TR, mWIG40TR, sWIG80TR
+Wyznaczenia uczestników indeksów WIG20, WIG20TR, mWIG40, mWIG40TR sWIG80, sWIG80TR WIG30 i WIG30TR, dokonuje
+się w oparciu o dane na 4 tygodnie przed trzecim piątkiem marca (rewizja roczna) oraz 4 tygodnie przed trzecim piątkiem
+czerwca, września i grudnia (korekty kwartalne).
+4.1.1 Selekcja wstępna
+W pierwszym etapie dokonuje się selekcji spółek, które mogą uczestniczyć w rankingu indeksów. Uczestnikami rankingu zostają
+spółki, które spełnią kryteria bazowe oraz nie znalazły się w ostatnim kwartylu zestawienia wg kapitalizacji w wolnym obrocie.
+4.1.2 Ranking indeksu
+Dla indeksów WIG20, WIG20TR, mWIG40, mWIG40TR, sWIG80, sWIG80TR, WIG30 i WIG30TR, i tworzony jest jeden wspólny
+ranking. Wyselekcjonowane spółki są pozycjonowane w rankingu w zależności od liczby punktów rankingowych. Punkty
+rankingowe oblicza się wg wzoru:
+R(i) = 0,4 * sT(i) + 0,6 * sC(i)
+R(i) - punkty rankingowe spółki „i”
+sT(i) - udział spółki „i” w łącznych obrotach akcjami spółek uczestniczących w rankingu za ostatnie 12 miesięcy
+sC(i) - udział spółki „i” w wartości akcji w wolnym obrocie spółek uczestniczących w rankingu w dniu jego sporządzenia.
+4.1.2.1 Miesięczny Wskaźnik Obrotu (MWO)
+Kwalifikacja spółki do danego indeksu w ramach rewizji rocznej lub korekty kwartalnej odbywa się dodatkowo w oparciu o
+Miesięczny Wskaźnik Obrotu (MWO), wyznaczany niezależnie dla Indeksów WIG20, mWIG40, sWIG80 i WIG30, przy czym dla
+WIG20 i WIG30 ustalana jest taka sama wartość MWO.
+Wskaźnik MWO jest wyznaczany na podstawie poniższego wzoru:
+MWO(%) = mediana(DWO(%))
+gdzie:
+𝑑𝑧𝑖𝑒𝑛𝑛𝑦 𝑤𝑜𝑙𝑢𝑚𝑒𝑛 𝑜𝑏𝑟𝑜𝑡𝑢
+𝐷𝑊𝑂(%) = --------------------------------------------------- * 100
+𝑙𝑖𝑐𝑧𝑏𝑎 𝑎𝑘𝑐𝑗𝑖 𝑤 𝑤𝑜𝑙𝑛𝑦𝑚 𝑜𝑏𝑟𝑜𝑐𝑖𝑒*
+*wg stanu na koniec miesiąca
+Poziomy wskaźnika dla każdej Spółki weryfikowane za okres ostatnich 12 pełnych miesięcy kalendarzowych przed dniem rankingu
+za wyjątkiem miesiąca, w którym spółka debiutowała, dla którego wskaźnik MWO jest wyznaczany na podstawie danych z sesji,
+na których spółka była notowana.
+Każda spółka, aby zakwalifikować się do listy uczestników Indeksu, przechodzi następujący proces weryfikacji:
+• pierwszy etap - kwalifikacja do indeksu następuje, gdy spółka przekroczy poziom wskaźnika MWO w 8 spośród 12
+miesięcy; spełnienie tego kryterium kończy weryfikację.
+• drugi etap - jeżeli spółka nie zakwalifikuje się do indeksu w pierwszym etapie, przeprowadzana jest weryfikacja w drugim
+etapie, w ramach której spółka kwalifikuje się do indeksu, gdy przekroczy poziom wskaźnika MWO w 4 spośród ostatnich
+6 miesięcy. Spełnienie tego kryterium kończy weryfikację.
+Jeśli spółka nie spełnia kryterium MWO w pierwszym lub drugim etapie, nie może być zakwalifikowana do danego indeksu.
+Poziom MWO ustala się na podstawie poniższego wzoru za okres 12 miesięcy wg stanu na koniec marca, czerwca, września i
+grudnia:
+𝑝𝑜𝑧𝑖𝑜𝑚 𝑀𝑊𝑂(%) = min 𝑖∈𝑁 (𝑀𝑊𝑂(%)𝑖 ) + 0,02 ∗ średnia 𝑖∈𝑁 (𝑀𝑊𝑂(%)𝑖 ),
+gdzie: N – portfel danego Indeksu zawierającego i-tą liczbę spółek
+Wyznaczone poziomy MWO dla każdego z indeksów publikowane są na stronie internetowej GPW Benchmark po ostatniej sesji
+stycznia, kwietnia, lipca i października.
+Kryterium MWO nie jest stosowane w pierwszych 12 miesiącach po debiucie, dla spółek, które weszły do indeksów w ramach
+tzw. „szybkiej ścieżki”.
+4.1.3 Uczestnicy indeksów WIG20 i WIG20TR
+W indeksach WIG20 i WIG20TR mogą uczestniczyć spółki z najwyższych pozycji w rankingu tego indeksu. Bezwarunkowo w
+indeksie:
+• uczestniczą spółki z pozycji 15 lub wyższej w rankingu do rewizji rocznej (10 lub wyższej w rankingu do korekty
+kwartalnej);
+• nie uczestniczą spółki z pozycji 26 lub niższej w rankingu do rewizji rocznej (31 lub niższej w rankingu do korekty
+kwartalnej).
+Spółki z pozycji 16-25 w rankingu do rewizji rocznej oraz 11-30 w rankingu do korekty kwartalnej są dodawane bądź usuwane z
+indeksu, jeżeli istnieje taka potrzeba.
+Spółki, które zajęły wysokie pozycje w rankingu indeksu i nie znalazły się na jego liście uczestników zostają wpisane na listę
+rezerwową indeksu.
+Wielkość pakietu akcji jest redukowana proporcjonalnie na dzień rankingu, jeżeli wartość akcji danej spółki znajdującej się w
+portfelu indeksu przekracza 15% jego wartości.
+4.1.4 Uczestnicy indeksu mWIG40 i mWIG40TR
+Bezwarunkowo w indeksie:
+• uczestniczą spółki z pozycji 50 lub wyższej w rankingu do rewizji rocznej (45 lub wyższej w rankingu do korekty
+kwartalnej);
+• nie uczestniczą spółki z pozycji 71 lub niższej w rankingu do rewizji rocznej (81 lub niższej w rankingu do korekty
+kwartalnej).
+Spółki z pozycji 51-70 w rankingu do rewizji rocznej oraz 46-80 w rankingu do korekty kwartalnej są dodawane bądź usuwane z
+indeksu jeżeli istnieje taka potrzeba.
+Spółki, które zajęły wysokie pozycje w rankingu indeksu i nie znalazły się na jego liście uczestników, zostają wpisane na listę
+rezerwową indeksu.
+Wielkość pakietu akcji jest redukowana proporcjonalnie na dzień rankingu, jeżeli wartość akcji danej spółki znajdującej się w
+portfelu indeksu przekracza 10% jego wartości.
+4.1.5 Uczestnicy indeksu sWIG80 i sWIG80TR
+Bezwarunkowo w indeksie:
+• uczestniczą spółki z pozycji 120 lub wyższej w rankingu do rewizji rocznej (110 lub wyższej w rankingu do korekty
+kwartalnej);
+• nie uczestniczą spółki z pozycji 161 lub niższej w rankingu do rewizji rocznej (181 lub niższej w rankingu do korekty
+kwartalnej).
+Spółki z pozycji 121-160 w rankingu do rewizji rocznej oraz 111-180 w rankingu do korekty kwartalnej są dodawane bądź usuwane
+z indeksu, jeżeli istnieje taka potrzeba.
+Spółki, które zajęły wysokie pozycje w rankingu indeksu i nie znalazły się na jego liście uczestników, zostają wpisane na listę
+rezerwową indeksu.
+Wielkość pakietu akcji jest redukowana proporcjonalnie na dzień rankingu, jeżeli wartość akcji danej spółki znajdującej się w
+portfelu indeksu przekracza 10% jego wartości.

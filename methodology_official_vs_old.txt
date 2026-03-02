@@ -1,0 +1,37 @@
+1. Free-float capitalization valuation (Kurs Zamknięcia)
+Old: Uses the closing price on ranking day directly
+Official (5.1.5): Closing price is chosen randomly from a 5-day window (ranking day + 4 preceding sessions). This is a significant anti-manipulation measure absent from the old description.
+2. Sector limit for WIG20
+Old: Not mentioned at all
+Official (5.2.4): Max 5 companies from one sector in WIG20. Also includes a rule (5.2.10) that sector-driven removals require the replacing company to rank at least 5 positions higher.
+3. Dual-listed companies restrictions
+Old: Not mentioned
+Official (5.4.6, 5.6.6): Dual-listed companies are excluded from mWIG40 if their market cap exceeds the median of WIG20 companies, and from sWIG80 if it exceeds the median of mWIG40 companies (both measured over the last 3 months).
+4. Reserve list sizes
+Old: Mentions reserve lists exist but gives no details on size
+Official (5.1.20): Specifies exact sizes — WIG20: 2, mWIG40: 4, sWIG80: 8, WIG30: 3. Also (5.1.22): WIG20 reserve list excludes companies ranked below position 40 in free-float capitalization.
+5. Fast-track (szybka ścieżka) thresholds
+Old: Not mentioned
+Official: Specifies capitalization thresholds for fast-track entry:
+WIG20 (5.2.20): 5% of index portfolio value
+mWIG40 (5.4.18): 2.5%
+sWIG80 (5.6.18): 1.25%
+All require 7 sessions after debut (5.2.21, 5.4.19, 5.6.19)
+6. Tender offer (wezwanie) rule
+Old: Not mentioned
+Official (5.1.15): If a company is subject to a 100% tender offer on ranking day, it stays in its current index regardless of ranking criteria.
+7. MWO verification during extraordinary corrections
+Old: Not mentioned
+Official (5.1.16): When adding a company from the reserve list during extraordinary correction, the administrator additionally verifies that the company met the MWO threshold in the last month before the correction. If not, the next reserve company is checked.
+8. Extraordinary correction cascade effects
+Old: Not mentioned
+Official (5.2.29, 5.4.27): WIG20 extraordinary corrections trigger corresponding corrections in mWIG40 and sWIG80. mWIG40 corrections trigger sWIG80 corrections.
+9. KNF/BFG suspension and exclusion rules
+Old: Not mentioned
+Official (5.2.23-5.2.28 etc.): Detailed rules for handling regulatory suspensions — 10-session grace period, reinstatement rules, and replacement procedures.
+10. Minimum participant safeguard
+Old: Not mentioned
+Official (5.2.16, 5.4.15, 5.6.15): If after revision/correction fewer than the target number of companies qualify, additional companies from lower positions are added to fill the index to its target count.
+11. Rights issue (prawo poboru) handling
+Old: Not mentioned
+Official (5.2.6, 5.4.5, 5.6.5): When shares are first traded ex-rights with a reference price lower than the last closing price, the share package is excluded from the index on the first ex-rights session.

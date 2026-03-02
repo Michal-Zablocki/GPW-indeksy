@@ -1,0 +1,372 @@
+5. SZCZEGÓŁOWE ZASADY KONSTRUKCJI INDEKSÓW WIG20, WIG20TR, WIG30,
+WIG30TR, mWIG40, mWIG40TR, sWIG80 ORAZ sWIG80TR
+5.1. Ranking Indeksu
+5.1.1. Ranking Indeksu służy dokonywaniu zmian w Portfelach Indeksów w wyniku rewizji
+lub korekty kwartalnej.
+5.1.2. Ranking Indeksu sporządzany jest na 4 tygodnie przed dniem rewizji lub korekty
+kwartalnej w Dniu Rankingu.
+5.1.3. Przy sporządzaniu Rankingu bierze się pod uwagę procentowy udział w łącznych
+obrotach oraz procentowy udział w łącznej wartości akcji w wolnym obrocie
+wszystkich Spółek Giełdowych, uwzględnianych w Rankingu.
+5.1.4. Wartość obrotów, stanowiącą podstawę Rankingu, oblicza się biorąc pod uwagę
+obroty akcjami w Systemie Kursu Jednolitego i Systemie Notowań Ciągłych za
+okres 12 miesięcy. W przypadku połączenia dwóch lub więcej Spółek, wartość
+obrotów akcjami tych Spółek jest sumowana.
+5.1.5. Wartość akcji w wolnym obrocie oblicza się jako iloczyn Kursu Zamknięcia akcji
+i liczby akcji w wolnym obrocie w Dniu Rankingu, przy czym Kurs Zamknięcia jest
+wybierany losowo z okresu obejmującego Dzień Rankingu i cztery Dni Sesyjne
+bezpośrednio go poprzedzające. W Rankingu nie uczestniczą Spółki, które na Dzień
+Rankingu znajdą się w ostatnim kwartylu zestawienia Spółek według wartości akcji
+w wolnym obrocie.
+5.1.6. Punkty rankingowe Spółek oblicza się na podstawie poniższego wzoru:
+𝑅(𝑖) = 0,4 ∗ 𝑠𝑇(𝑖) + 0,6 ∗ 𝑠𝐶(𝑖)
+gdzie:
+R(i) - punkty rankingowe Spółki „i”
+sT(i) - procentowy udział obrotu akcjami Spółki „i” w łącznych obrotach akcjami
+Spółek uczestniczących w Rankingu
+sC(i) - procentowy udział wartości akcji w wolnym obrocie spółki „i” w wartości
+akcji w wolnym obrocie Spółek uczestniczących w Rankingu
+5.1.7. Kwalifikacja Spółki do danego Indeksu w ramach rewizji rocznej lub korekty
+kwartalnej odbywa się dodatkowo w oparciu o Miesięczny Wskaźnik Obrotu (MWO),
+wyznaczany niezależnie dla Indeksów WIG20, mWIG40, sWIG80 i WIG30, przy
+czym dla WIG20 i WIG30 ustalana jest taka sama wartość MWO.
+5.1.8. MWO jest wyznaczany na podstawie poniższego wzoru:
+𝑀𝑊𝑂(%) = mediana(DWO(%))
+gdzie:
+𝐷𝑊𝑂(%) = 𝑑𝑧𝑖𝑒𝑛𝑛𝑦 𝑤𝑜𝑙𝑢𝑚𝑒𝑛 𝑜𝑏𝑟𝑜𝑡𝑢
+𝑙𝑖𝑐𝑧𝑏𝑎 𝑎𝑘𝑐𝑗𝑖 𝑤 𝑤𝑜𝑙𝑛𝑦𝑚 𝑜𝑏𝑟𝑜𝑐𝑖𝑒 ∗ ∗ 100
+*wg stanu na koniec miesiąca
+5.1.9. Poziomy wskaźnika dla każdej Spółki weryfikowane za okres ostatnich 12 pełnych
+miesięcy kalendarzowych przed Dniem Rankingu, za wyjątkiem miesiąca w którym
+Spółka debiutowała, dla którego MWO jest wyznaczany na podstawie danych
+z Sesji, na których Spółka była notowana.
+5.1.10. Każda Spółka, będąca Uczestnikiem danego Indeksu oraz każda Spółka,
+debiutująca w Indeksie, aby zakwalifikować się do listy Uczestników Indeksu,
+przechodzi następujący proces weryfikacji:
+a) pierwszy etap - kwalifikacja do Indeksu następuje, gdy Spółka przekroczy
+poziom MWO w 8 spośród 12 miesięcy; spełnienie tego kryterium kończy
+weryfikację.
+b) drugi etap - jeżeli Spółka nie zakwalifikuje się do Indeksu w pierwszym
+etapie, przeprowadzana jest weryfikacja w drugim etapie, w ramach której
+Spółka kwalifikuje się do Indeksu, gdy przekroczy poziom MWO w 4 spośród
+ostatnich 6 miesięcy. Spełnienie tego kryterium kończy weryfikację.
+5.1.11. Jeśli Spółka nie spełnia kryterium MWO w pierwszym lub drugim etapie, nie może
+być zakwalifikowana do danego Indeksu, z zastrzeżeniem pkt 5.1.14.
+5.1.12. Poziom MWO ustala się na podstawie poniższego wzoru za okres 12 miesięcy wg
+stanu na koniec marca, czerwca, września i grudnia:
+𝑝𝑜𝑧𝑖𝑜𝑚 𝑀𝑊𝑂(%) = min
+𝑖∈𝑁 (𝑀𝑊𝑂(%)𝑖) + 0,02 ∗ średnia
+𝑖∈𝑁 (𝑀𝑊𝑂(%)𝑖),
+gdzie:
+N – portfel danego Indeksu zawierającego i-tą liczbę Spółek
+5.1.13. Wyznaczone poziomy MWO dla każdego z Indeksów publikowane są na stronie
+internetowej Administratora odpowiednio po ostatniej Sesji kwietnia, lipca,
+października i stycznia.
+5.1.14. Spełnianie kryterium poziomu MWO nie ma zastosowania do Spółek, które zostały
+uczestnikami Indeksu WIG20, mWIG40, sWIG80 lub WIG30 w trybie korekty
+nadzwyczajnej, o której mowa odpowiednio w pkt 5.2.20, 5.4.18, 5.6.18 oraz
+5.8.20, w pierwszych 12 miesiącach po wprowadzeniu akcji Spółki do Obrotu
+Giełdowego (debiutu), z wyjątkiem sytuacji, w której podstawowe kryteria
+kwalifikacji, tj. wartość obrotów i wartość akcji w wolnym obrocie, wskazują na
+możliwość kwalifikacji Spółki do Indeksu o bardziej restrykcyjnych kryteriach.
+5.1.15. Jeśli w Dniu Rankingu Spółka pozostaje w procedurze ogłoszonego dobrowolnego
+wezwania do zapisywania się na 100% akcji, Spółka pozostanie w dotychczasowym
+Indeksie WIG20, mWIG40, sWIG80 lub WIG30, nawet jeśli pozostałe kryteria
+kwalifikacji wskazywałyby na zmianę przynależności Spółki do danego Portfela
+Indeksu.
+5.1.16. W przypadku korekty nadzwyczajnej polegającej na dodaniu do listy Uczestników
+danego Indeksu Spółki znajdującej się na najwyższej pozycji na liście rezerwowej
+do danego Indeksu, Administrator dokona dodatkowej weryfikacji Spółki
+polegającej na sprawdzeniu czy w ostatnim miesiącu przed korektą nadzwyczajną
+Spółka spełniała kryterium poziomu MWO dla danego Indeksu. W przypadku
+negatywnej weryfikacji, Administrator dokona dodatkowej weryfikacji dla kolejnej
+Spółki z listy rezerwowej dla danego Indeksu.
+5.1.17. Spółka wchodząca w skład Indeksu WIG20, mWIG40 albo sWIG80 nie może być
+jednocześnie Uczestnikiem innego z tych Indeksów.
+5.1.18. Na podstawie Rankingu, dla Indeksów WIG20, mWIG40, sWIG80 oraz WIG30
+tworzone są również listy rezerwowe Uczestników Indeksu, które służą do
+uzupełniania list Uczestników Indeksu podczas korekty nadzwyczajnej.
+5.1.19. Lista rezerwowa podawana jest do publicznej wiadomości.
+5.1.20. Lista rezerwowa dla indeksu WIG20 zawiera 2 Spółki, dla indeksu mWIG40 zawiera
+4 Spółki, dla indeksu sWIG80 zawiera 8 Spółek, a dla indeksu WIG30 zawiera
+3 Spółki. W przypadku korekty nadzwyczajnej opisanej w pkt. 5.1.18 lista
+rezerwowa danego Indeksu jest uzupełniana o kolejną Spółkę spełniającą kryteria
+Indeksu, a informacja w tej sprawie jest podawana do publicznej wiadomości.
+5.1.21. Wielkości Pakietów Akcji Spółek umieszczonych na liście rezerwowej wyznacza się
+na podstawie wzorów stosowanych przy rewizji lub przy korekcie.
+5.1.22 Na liście rezerwowej Indeksu WIG20 nie jest uwzględniana Spółka, która
+w zestawieniu Spółek według wartości akcji w wolnym obrocie znajduje się na
+pozycji niższej niż 40.
+
+5.2. Warszawski Indeks Giełdowy Dużych Spółek WIG20
+5.2.1. W skład Portfela Indeksu WIG20 wchodzą Pakiety Akcji 20 Uczestników.
+W szczególnie uzasadnionych przypadkach dopuszcza się sytuację, że w Indeksie
+uczestniczy więcej lub mniej niż 20 Uczestników.
+5.2.2. Datą Bazową Indeksu jest 16 kwietnia 1994 roku.
+5.2.3. Wartość Indeksu w Dniu Bazowym wynosi 1.000,00 punktów.
+5.2.4. Liczba Uczestników Indeksu zakwalifikowanych do jednego sektora, według
+stosowanej Klasyfikacji Sektorowej, nie może być większa niż 5.
+5.2.5. Wartość Indeksu wyznaczana jest bez uwzględniania dochodów z tytułu dywidend.
+5.2.6. W przypadku notowania akcji Spółki po raz pierwszy „bez prawa poboru” z Kursem
+Odniesienia, niższym niż ostatni Kurs Zamknięcia, Pakiet Akcji tej Spółki nie jest
+uwzględniany na pierwszej Sesji „bez prawa poboru” w Portfelu Indeksu.
+Zapowiedź przewidywanej zmiany w Portfelu Indeksu związanej z niniejszą
+operacją może zostać podana do publicznej wiadomości na 1 dzień przed dniem
+ostatniego notowania akcji danej Spółki z prawem poboru. Informacje
+o przeprowadzeniu niniejszej operacji podawane są do publicznej wiadomości po
+zakończeniu Sesji, podczas której akcje tej Spółki były po raz ostatni notowane
+z prawem poboru.
+5.2.7. Rewizja roczna Indeksu przeprowadzana jest po Sesji trzeciego piątku marca na
+podstawie Rankingu sporządzonego na 4 tygodnie przed dniem rewizji, a jej celem
+jest dokonanie niezbędnych zmian listy Uczestników Indeksu oraz wyznaczenie
+nowych Pakietów Akcji wszystkich Uczestników Indeksu.
+5.2.8. Uczestnikami Indeksu po rewizji rocznej zostają Spółki, które zajęły co najmniej 15
+pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję niższą niż 25.
+5.2.9. Uczestnikami Indeksu po rewizji rocznej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 16 a 25, jeżeli na liście Uczestników Indeksu zwolniło
+się miejsce i liczba Uczestników spadła poniżej 20.
+5.2.10. W sytuacji, gdy z zasad zmiany listy Uczestników Indeksu wynika, że nie będzie
+spełniony warunek określony w pkt 5.2.4, to skreślenie Spółki z listy Uczestników
+Indeksu może nastąpić tylko wówczas, gdy Spółka wpisywana na listę Uczestników
+zajmuje pozycję w Rankingu co najmniej o 5 pozycji wyższą od Spółki skreślanej.
+5.2.11. Pakiety Akcji Spółek wchodzących w skład Portfela Indeksu po rewizji rocznej
+wyznaczane są według stanu na Dzień Rankingu.
+5.2.12. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+15% jego łącznej wartości.
+5.2.13. Korekta kwartalna jest przeprowadzana po Sesji trzeciego piątku czerwca, września
+i grudnia, na podstawie Rankingu sporządzonego na 4 tygodnie przed dniem
+korekty, a jej celem jest przeprowadzenie niezbędnych zmian listy Uczestników
+Indeksu.
+5.2.14. Uczestnikami Indeksu po korekcie kwartalnej zostają Spółki, które zajęły co
+najmniej 10 pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję
+niższą niż 30.
+5.2.15. Uczestnikami Indeksu po korekcie kwartalnej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 11 a 30, jeżeli na liście Uczestników zwolniło się
+miejsce i liczba Uczestników spadła poniżej 20.
+5.2.16. W przypadku, gdyby po przeprowadzeniu rewizji rocznej lub korekty kwartalnej do
+Indeksu miało zakwalifikować się mniej niż 20 Spółek, na listę Uczestników Indeksu
+wpisane zostaną Spółki z pozycji niższej niż 25 dla rewizji oraz z pozycji niższej niż
+30 dla korekty, spełniające kryteria Indeksu, tak aby lista Uczestników Indeksu
+liczyła 20 Spółek.
+5.2.17. W sytuacji, gdy z zasad zmiany listy Uczestników Indeksu wynika, że nie będzie
+spełniony warunek określony w pkt 5.2.4, to skreślenie Spółki z listy Uczestników
+Indeksu może nastąpić tylko wówczas, gdy Spółka wpisywana na listę Uczestników
+zajmuje pozycję w Rankingu co najmniej o 5 pozycji wyższą od Spółki skreślanej.
+5.2.18. Pakiety Akcji Spółek, które zostaną Uczestnikami Indeksu po korekcie, wyznaczane
+są według stanu na Dzień Rankingu.
+5.2.19. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+15% jego wartości.
+5.2.20. Nadzwyczajna korekta listy Uczestników Indeksu może zostać przeprowadzona
+w ramach tzw. szybkiej ścieżki, polegającej na kwalifikacji i wpisaniu na listę
+Uczestników Indeksu nowo wprowadzanej do Obrotu Giełdowego Spółki, jeśli
+Kapitalizacja Pakietu w dniu pierwszego notowania stanowi co najmniej 5% łącznej
+wartości Kapitalizacji Pakietów Spółek z Portfela Indeksu na Sesji w tym dniu.
+5.2.21. Kwalifikacja Spółki do Indeksu, o której mowa w pkt. 5.2.20 może nastąpić po
+siedmiu Sesjach od jej debiutu.
+5.2.22. W przypadku dokonania korekty nadzwyczajnej w wyniku wprowadzenia do Obrotu
+Giełdowego nowej Spółki, z listy Uczestników Indeksu zawsze skreśla się Spółkę,
+która w ostatnim Rankingu Indeksu jest na najniższej pozycji.
+5.2.23. W przypadku podjęcia przez GPW decyzji o wykluczeniu z Obrotu Giełdowego akcji
+danej Spółki na żądanie KNF lub BFG, Administrator usuwa daną Spółkę z listy
+Uczestników danego Indeksu zgodnie z zasadami określonymi w pkt 4.4.5 - 4.4.7
+oraz wprowadza na listę Uczestników Indeksu Spółkę, która znalazła się w ostatnim
+Rankingu Indeksu na najwyższej pozycji, ale nie została do tego Indeksu
+zakwalifikowana.
+5.2.24. W przypadku zawieszenia Obrotu Giełdowego akcjami danej Spółki na żądanie KNF
+lub BFG, może zostać przeprowadzona nadzwyczajna korekta Uczestników
+Indeksu, polegająca na wykreśleniu danej Spółki z listu Uczestników Indeksu bez
+jej zastępowania inną Spółką.
+5.2.25. Jeżeli przed upływem 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa
+w pkt 5.2.24, nastąpi wznowienie Obrotu akcjami Spółki skreślonej z listy
+Uczestników Indeksu WIG20, Spółka ta podlega niezwłocznie ponownemu wpisaniu
+na tę listę.
+5.2.26. Po upływie 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa w pkt 5.2.24,
+miejsce Spółki skreślonej z listy Uczestników Indeksu zajmuje niezwłocznie Spółka,
+która znalazła się w ostatnim Rankingu Indeksu na najwyższej pozycji, ale nie
+została do tego Indeksu zakwalifikowana.
+5.2.27. W szczególnych przypadkach może zostać przeprowadzona nadzwyczajna korekta
+Uczestników Indeksu w celu skreślenia Spółki z listy Uczestników Indeksu WIG20.
+5.2.28. W przypadku dokonania korekty nadzwyczajnej, miejsce Spółki skreślonej z listy
+Uczestników Indeksu zajmuje Spółka, która znalazła się w ostatnim Rankingu
+Indeksu na najwyższej pozycji, ale nie została do tego Indeksu zakwalifikowana.
+5.2.29. Korekta nadzwyczajna Indeksu WIG20 skutkuje odpowiednią korektą Indeksów
+mWIG40 oraz sWIG80.
+
+5.4. Warszawski Indeks Giełdowy Średnich Spółek mWIG40
+5.4.1. W skład Portfela Indeksu wchodzą Pakiety Akcji 40 Spółek. W szczególnie
+uzasadnionych przypadkach dopuszcza się sytuację, że w Indeksie uczestniczy
+więcej lub mniej niż 40 Spółek.
+5.4.2. Datą Bazową Indeksu jest 31 grudnia 1997 roku.
+5.4.3. Wartość Indeksu w Dniu Bazowym wynosi 1.000,00 punktów.
+5.4.4. Wartość Indeksu wyznaczana jest bez uwzględniania dochodów z tytułu dywidend.
+5.4.5. W przypadku notowania akcji Spółki po raz pierwszy „bez prawa poboru” z Kursem
+Odniesienia, niższym niż ostatni Kurs Zamknięcia, Pakiet Akcji tej Spółki nie jest
+uwzględniany na pierwszej Sesji „bez prawa poboru” w Portfelu Indeksu.
+Zapowiedź przewidywanej zmiany w Portfelu Indeksu związanej z niniejszą
+operacją może zostać podana do publicznej wiadomości na 1 dzień przed dniem
+ostatniego notowania akcji danej Spółki z prawem poboru. Informacje
+o przeprowadzeniu niniejszej operacji podawane są do publicznej wiadomości po
+zakończeniu Sesji, podczas której akcje tej Spółki były po raz ostatni notowane
+z prawem poboru.
+5.4.6. Na listę Uczestników Indeksu nie mogą być wpisane Spółki w notowaniu
+równoległym („dual listed”) o Kapitalizacji Rynkowej Spółki w Dniu Rankingu
+powyżej mediany Kapitalizacji Rynkowej wszystkich Spółek uczestniczących w
+Indeksie WIG20. Wartość mediany obliczana jest na podstawie Kapitalizacji
+Rynkowej wszystkich Spółek z Indeksu WIG20 w okresie ostatnich trzech miesięcy
+przed Dniem Rankingu.
+5.4.7. Rewizja roczna Indeksu przeprowadzana jest po Sesji trzeciego piątku marca na
+podstawie Rankingu sporządzonego na 4 tygodnie przed dniem rewizji, a jej celem
+jest wyznaczenie nowych Pakietów Akcji wszystkich Uczestników Indeksu.
+5.4.8. Uczestnikami Indeksu po rewizji rocznej zostają Spółki, które zajęły co najmniej 50
+pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję niższą niż 70.
+5.4.9. Uczestnikami Indeksu po rewizji rocznej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 51 a 70, jeżeli na liście Uczestników zwolniło się
+miejsce i liczba Uczestników spadła poniżej 40.
+5.4.10. Pakiety Akcji Spółek wchodzących w skład Portfela Indeksu po rewizji rocznej
+wyznaczane są według stanu na Dzień Rankingu.
+5.4.11. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+10% jego łącznej wartości.
+5.4.12. Korekta kwartalna jest przeprowadzana po Sesji trzeciego piątku czerwca, września
+i grudnia, na podstawie Rankingu sporządzonego na 4 tygodnie przed dniem
+korekty, a jej celem jest przeprowadzenie niezbędnych zmian składu Uczestników.
+5.4.13. Uczestnikami Indeksu po korekcie kwartalnej zostają Spółki, które zajęły co
+najmniej 45 pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję
+niższą niż 80.
+5.4.14. Uczestnikiem Indeksu po korekcie kwartalnej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 46 a 80, jeżeli na liście Uczestników zwolniło się
+miejsce i liczba Uczestników spadła poniżej 40.
+5.4.15. W przypadku, gdyby po przeprowadzeniu rewizji rocznej lub korekty kwartalnej do
+indeksu miało zakwalifikować się mniej niż 40 Spółek, na listę Uczestników Indeksu
+wpisane zostaną Spółki z pozycji niższej niż 70 dla rewizji oraz z pozycji niższej niż
+80 dla korekty, spełniające kryteria Indeksu, tak aby lista Uczestników Indeksu
+liczyła 40 Spółek.
+5.4.16. Pakiety Akcji Spółek, które zostaną Uczestnikami Indeksu po korekcie wyznaczane
+są według stanu na Dzień Rankingu.
+5.4.17. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+10% jego łącznej wartości.
+5.4.18. Nadzwyczajna korekta listy Uczestników Indeksu może zostać przeprowadzona
+w ramach tzw. szybkiej ścieżki, polegającej na kwalifikacji i wpisaniu na listę
+Uczestników Indeksu nowo wprowadzanej do Obrotu Giełdowego Spółki, jeśli
+Kapitalizacja Pakietu w dniu pierwszego notowania stanowi co najmniej 2,5%
+łącznej wartości Kapitalizacji Pakietów Spółek z Portfela Indeksu na Sesji w tym
+dniu.
+5.4.19. Kwalifikacja Spółki do Indeksu, o której mowa w pkt. 5.4.18 może nastąpić po
+siedmiu Sesjach od jej debiutu.
+5.4.20. W przypadku dokonania korekty nadzwyczajnej w wyniku wprowadzenia do Obrotu
+Giełdowego nowej Spółki, z listy Uczestników Indeksu zawsze skreśla się Spółkę,
+która w ostatnim Rankingu Indeksu jest na najniższej pozycji.
+5.4.21. W przypadku podjęcia przez GPW decyzji o wykluczeniu z Obrotu Giełdowego akcji
+danej Spółki na żądanie KNF lub BFG, Administrator usuwa daną Spółkę z listy
+Uczestników danego Indeksu zgodnie z zasadami określonymi w pkt 4.4.4 - 4.4.7
+oraz wprowadza na listę Uczestników Indeksu Spółkę, która znalazła się w ostatnim
+Rankingu Indeksu na najwyższej pozycji, ale nie została do tego Indeksu
+zakwalifikowana.
+5.4.22. W przypadku zawieszenia Obrotu Giełdowego akcjami danej Spółki na żądanie KNF
+lub BFG może zostać przeprowadzona nadzwyczajna korekta, polegająca na
+wykreśleniu danej Spółki z listy Uczestników Indeksu bez jej zastępowania inną
+Spółką.
+5.4.23. Jeżeli przed upływem 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa w
+pkt 5.4.22, nastąpi wznowienie obrotu akcjami Spółki skreślonej z listy Uczestników
+Indeksu, Spółka ta podlega niezwłocznie ponownemu wpisaniu na tę listę.
+5.4.24. Po upływie 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa w pkt 5.4.22,
+miejsce Spółki skreślonej z listy Uczestników Indeksu zajmuje niezwłocznie Spółka
+z listy rezerwowej Uczestników Indeksu.
+5.4.25. W szczególnych przypadkach może zostać przeprowadzona nadzwyczajna korekta,
+polegająca na usunięciu Spółki z listy Uczestników Indeksu.
+5.4.26. W przypadku dokonania korekty nadzwyczajnej, miejsce Spółki skreślonej z listy
+Uczestników Indeksu zajmuje Spółka, która znalazła się w ostatnim Rankingu
+Indeksu na najwyższej pozycji, ale nie została do tego Indeksu zakwalifikowana.
+5.4.27. Korekta nadzwyczajna Indeksu skutkuje odpowiednią korektą Indeksu sWIG80.
+
+5.6. Warszawski Indeks Giełdowy Małych Spółek sWIG80
+5.6.1. W skład Portfela Indeksu wchodzą Pakiety Akcji 80 Spółek. W szczególnie
+uzasadnionych przypadkach dopuszcza się sytuację, że w Indeksie uczestniczy
+więcej lub mniej niż 80 Spółek.
+5.6.2. Datą Bazową Indeksu jest 31 grudnia 1994 roku.
+5.6.3. Wartość Indeksu w Dniu Bazowym wynosi 1.000,00 punktów.
+5.6.4. Wartość Indeksu wyznaczana jest bez uwzględniania dochodów z tytułu dywidend.
+5.6.5. W przypadku notowania akcji Spółki po raz pierwszy „bez prawa poboru” z Kursem
+Odniesienia, niższym niż ostatni Kurs Zamknięcia, Pakiet Akcji tej Spółki nie jest
+uwzględniany na pierwszej Sesji „bez prawa poboru” w Portfelu Indeksu.
+Zapowiedź przewidywanej zmiany w Portfelu Indeksu związanej z niniejszą
+operacją może zostać podana do publicznej wiadomości na 1 dzień przed dniem
+ostatniego notowania akcji danej Spółki z prawem poboru. Informacje
+o przeprowadzeniu niniejszej operacji podawane są do publicznej wiadomości po
+zakończeniu Sesji, podczas której akcje tej Spółki były po raz ostatni notowane
+z prawem poboru.
+5.6.6. Na listę Uczestników Indeksu nie mogą być wpisane Spółki w notowaniu
+równoległym („dual listed”) o Kapitalizacji Rynkowej w Dniu Rankingu powyżej
+mediany Kapitalizacji Rynkowej wszystkich Spółek uczestniczących w Indeksie
+mWIG40. Wartość mediany obliczana jest na podstawie Kapitalizacji Rynkowej
+wszystkich Spółek z Indeksu mWIG40 w okresie ostatnich trzech miesięcy przed
+Dniem Rankingu.
+5.6.7. Rewizja roczna Indeksu przeprowadzana jest po Sesji trzeciego piątku marca na
+podstawie Rankingu sporządzonego na 4 tygodnie przed dniem rewizji, a jej celem
+jest wyznaczenie nowych Pakietów Akcji wszystkich Uczestników Indeksu.
+5.6.8. Uczestnikami Indeksu po rewizji rocznej zostają Spółki, które zajęły co najmniej
+120 pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję niższą niż
+160.
+5.6.9. Uczestnikami Indeksu po rewizji rocznej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 121 a 160, jeżeli na liście Uczestników zwolniło się
+miejsce i liczba Uczestników spadła poniżej 80.
+5.6.10. Pakiety Akcji Spółek wchodzących w skład Portfela Indeksu po rewizji rocznej
+wyznaczane są według stanu na Dzień Rankingu.
+5.6.11. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+10% jego łącznej wartości.
+5.6.12. Korekta kwartalna jest przeprowadzana po Sesji trzeciego piątku czerwca, września
+i grudnia, na podstawie Rankingu sporządzonego na 4 tygodnie przed dniem
+korekty, a jej celem jest przeprowadzenie niezbędnych zmian składu Uczestników.
+5.6.13. Uczestnikami Indeksu po korekcie kwartalnej zostają Spółki, które zajęły co
+najmniej 110 pozycję w Rankingu, zaś opuszczają go Spółki, które zajęły pozycję
+niższą niż 180.
+5.6.14. Uczestnikami Indeksu po korekcie kwartalnej pozostają również Spółki, które zajęły
+najwyższą pozycję pomiędzy 111 a 180, jeżeli na liście Uczestników zwolniło się
+miejsce i liczba Uczestników spadła poniżej 80.
+5.6.15. W przypadku, gdyby po przeprowadzeniu rewizji rocznej lub korekty kwartalnej do
+indeksu miało zakwalifikować się mniej niż 80 Spółek, na listę Uczestników Indeksu
+wpisane zostaną Spółki z pozycji niższej niż 160 dla rewizji oraz z pozycji niższej
+niż 180 dla korekty, spełniające kryteria Indeksu, tak aby lista Uczestników Indeksu
+liczyła 80 Spółek.
+5.6.16. Pakiety Akcji Spółek, które zostaną Uczestnikami Indeksu po korekcie wyznaczane
+są według stanu na Dzień Rankingu.
+5.6.17. Wielkość Pakietu Akcji jest redukowana proporcjonalnie na Dzień Rankingu, jeżeli
+Kapitalizacja Pakietu danej Spółki znajdującej się w Portfelu Indeksu przekracza
+10% jego łącznej wartości.
+5.6.18. Nadzwyczajna korekta listy Uczestników Indeksu może zostać przeprowadzona
+w ramach tzw. szybkiej ścieżki, polegającej na kwalifikacji i wpisaniu na listę
+Uczestników Indeksu nowo wprowadzanej do Obrotu Giełdowego Spółki, jeśli
+Kapitalizacja Pakietu w dniu pierwszego notowania stanowi co najmniej 1,25%
+łącznej wartości Kapitalizacji Pakietów Spółek z Portfela Indeksu na Sesji w tym
+dniu.
+5.6.19. Kwalifikacja Spółki do Indeksu, o której mowa w pkt. 5.6.18 może nastąpić po
+siedmiu Sesjach od jej debiutu.
+5.6.20. W przypadku dokonania korekty nadzwyczajnej w wyniku wprowadzenia do Obrotu
+Giełdowego nowej Spółki, z listy Uczestników Indeksu zawsze skreśla się Spółkę,
+która w ostatnim Rankingu Indeksu jest na najniższej pozycji.
+5.6.21. W przypadku podjęcia przez GPW decyzji o wykluczeniu z Obrotu Giełdowego akcji
+danej Spółki na żądanie KNF lub BFG, Administrator usuwa daną Spółkę z listy
+Uczestników danego Indeksu zgodnie z zasadami określonymi w pkt 4.4.4 - 4.4.7
+oraz wprowadza na listę Uczestników Indeksu Spółkę, która znalazła się w ostatnim
+Rankingu Indeksu na najwyższej pozycji, ale nie została do tego Indeksu
+zakwalifikowana.
+5.6.22. W przypadku zawieszenia Obrotu Giełdowego akcjami danej Spółki na żądanie KNF
+lub BFG, może zostać przeprowadzona nadzwyczajna korekta listy Uczestników
+Indeksu, polegająca na wykreśleniu danej Spółki z listu Uczestników Indeksu bez
+jej zastępowania inną Spółką.
+5.6.23. Jeżeli przed upływem 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa
+w pkt 5.6.22, nastąpi wznowienie Obrotu akcjami Spółki skreślonej z listy
+Uczestników Indeksu, Spółka ta podlega niezwłocznie ponownemu wpisaniu na tę
+listę.
+5.6.24. Po upływie 10 Dni Sesyjnych od zawieszenia Obrotu, o którym mowa w pkt 5.6.22,
+miejsce Spółki skreślonej z listy Uczestników Indeksu zajmuje niezwłocznie Spółka
+z listy rezerwowej Uczestników Indeksu.
+5.6.25. W szczególnych przypadkach może zostać przeprowadzona nadzwyczajna korekta,
+polegająca na usunięciu Spółki z listy Uczestników Indeksu.
+5.6.26. W przypadku dokonania korekty nadzwyczajnej, miejsce Spółki skreślonej z listy
+Uczestników Indeksu zajmuje Spółka, która znalazła się w ostatnim Rankingu
+Indeksu na najwyższej pozycji, ale nie została do tego Indeksu zakwalifikowana.

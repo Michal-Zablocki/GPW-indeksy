@@ -13,11 +13,13 @@ plik indices.py
 9. clean_transform_wig_components - ręcznie ściągnąć obecną zawartość indeksów
 10. wynik końcowy: data/results/ranking_{date}.csv
 
+# TODO [high] - mieć aktualną liczbę akcji w FF => wg stanu na koniec miesiąca
 # TODO [high] - zobaczyć, czemu nie jest dokładne
 # TODO [medium] - używać pliku z get_shares_dict do get_ranking_candidates
 # TODO [medium] - dodać przewidywaną wartość kupna, porównać z obrotami
-# TODO [medium] stworzyć osobne rankingi dla: wig20, mwig40, swig80, wig140, wig
-# TODO [low] - get data on actual price volume rather than (open + close) / 2 * volume
-# TODO [low] improve readability
+# TODO [medium] - stworzyć osobne rankingi dla: wig20, mwig40, swig80, wig140, wig, uwzględnić ile spółek się kwalifikuje i z których pozycji, na jakich zasadach
+# TODO [low] - uwzględnić dual-listing
+# TODO [low] - poprawić czytelność
+# TODO [low] - get data on actual price volume rather than (open + close) / 2 * volume [sT calc]
 
 voila

@@ -4,3 +4,4 @@
 /data/output/*
 /data/results/stooq/*
 *.pdf
+.venv
